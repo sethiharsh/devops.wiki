@@ -6,6 +6,7 @@
 | Cluster | Cluster IP | TOKEN | Certificate |
 |---------|---------------|----------|-------------------|
 | Appdev  | 10.216.115.56 |  [Appdev Token](files/appdev_token.txt "appdev.txt") | [Appdev Certificate](files/ca_data.pem "appdev_cert")|
+| Appdev2  | 10.216.115.88 |  [Appdev Token](files/appdev_token.txt "appdev.txt") | [Appdev Certificate](files/ca_data.pem "appdev_cert")|
 
 
 
