@@ -3,13 +3,6 @@
  - Download the ENV certificate and token from below active accounts on server.
  - Below are currently available readOnly service account.
 
-| Cluster | Cluster IP | TOKEN | Certificate |
-|---------|---------------|----------|-------------------|
-| Appdev  | 10.216.115.56 |  [Appdev Token](files/appdev_token.txt "appdev.txt") | [Appdev Certificate](files/ca_data.pem "appdev_cert")|
-| Appdev2  | 10.216.115.88 |  [Appdev Token](files/appdev_token.txt "appdev.txt") | [Appdev Certificate](files/ca_data.pem "appdev_cert")|
-
-
-
 # Steps to configure read only user
  - Place the certificate file on server where kubetools are configured.
  - Run below commands to set up.
