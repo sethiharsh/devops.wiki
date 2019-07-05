@@ -1,3 +1,6 @@
+# Background
+As kubernetes docs and Articles uses certificate to create or authenticate users for kubectl client. However there is one easy way to do it by using ServiceAccount. One can use ServiceAccount as a group to provide RBAC control authentication and it is very easy and descriptive. Here are the steps. All the steps will be executing in default namespace. We are going to create a pod readonly user which can get,list,watch any pod in all namespaces.
+
 # Pre-requisite
 
  - Download the ENV certificate and token from below active accounts on server.
